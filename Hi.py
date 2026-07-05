@@ -41,4 +41,4 @@ async def fine(ctx, member: discord.Member, amount: str, *, reason: str):
 
     await ctx.send("✅ Fine has been issued successfully.")
 
-bot.run(os.getenv("MTUyMjIxNzAwNDQ5MTM0MTg3NA.G0Wd8M.cxmin_mJpRitG8-9DESNAmc-7U1gT9CiDeVnD0"))
+bot.run(os.getenv("TOKEN"))
